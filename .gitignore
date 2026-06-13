@@ -1,0 +1,9 @@
+# Build artifacts — generated from SKILL.md by build.sh, attached to GitHub Releases, never committed
+*.plugin
+dist/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
